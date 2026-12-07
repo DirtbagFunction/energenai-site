@@ -35,7 +35,8 @@ nav{display:flex;align-items:center;justify-content:space-between;height:64px}
 .links{display:flex;gap:26px;font-size:14px}
 .links a{color:var(--muted)}
 .links a:hover{color:var(--text);text-decoration:none}
-@media (max-width:720px){.links{display:none}}
+@media (max-width:1180px){.links{gap:18px;font-size:13.5px}}
+@media (max-width:1020px){.links{display:none}}
 
 /* hero */
 .hero{position:relative;overflow:hidden;padding:96px 0 84px;border-bottom:1px solid var(--line)}
@@ -178,6 +179,15 @@ h2 .badge{-webkit-text-fill-color:var(--accent2)}
 .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
 .js .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}.card,.shot img{transition:none}}
+
+/* agent-egress before/after (2026-12-07) */
+.flow{display:grid;gap:10px;margin-top:4px}
+.flow .step{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--bg2)}
+.flow .who{font-size:12px;font-weight:600;letter-spacing:.4px;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.flow .msg{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13.5px;line-height:1.55;color:var(--text);overflow-wrap:anywhere}
+.flow .pii{color:var(--accent2)}
+.flow .tok{color:var(--accent);font-weight:600}
+.flow .arrow{text-align:center;color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
@@ -192,8 +202,9 @@ h2 .badge{-webkit-text-fill-color:var(--accent2)}
       <a href="#building">Building</a>
       <a href="#method">Method</a>
       <a href="#research">Research</a>
-      <a href="#wireless">Wireless Power</a>
-      <a href="#security">Edge Security</a>
+      <a href="#wireless">Wireless</a>
+      <a href="#gateway">AI Gateway</a>
+      <a href="#security">Security</a>
       <a href="#services">Services</a>
       <a href="#ai">Applied AI</a>
       <a href="#government">Government</a>
@@ -210,7 +221,7 @@ h2 .badge{-webkit-text-fill-color:var(--accent2)}
         <h1>Power without wires.<br><span>Intelligence built in.</span></h1>
         <p class="lede">EnergenAI LLC is an AI research and engineering company focused on privacy, security and energy. We build edge-AI systems that keep data on the network it belongs to, generative-agent systems, and a millimeter-wave wireless power system - measured, not assumed - and bring the same engineering to commercial and government customers.</p>
         <div class="cta">
-          <a class="btn primary" href="#building">What we're building</a>
+          <a class="btn primary" href="#gateway">What we're building</a>
           <a class="btn ghost" href="#services">Services &amp; pricing</a>
         </div>
       </div>
@@ -218,10 +229,50 @@ h2 .badge{-webkit-text-fill-color:var(--accent2)}
     </div>
   </section>
 
-  <section id="building">
+  <section id="gateway">
     <div class="wrap split">
       <div>
         <div class="kicker">What we're building</div>
+        <h2>agent-egress: use cloud AI without handing it your clients' data <span class="badge">Working prototype</span></h2>
+        <p class="sub">Offices are giving AI assistants and agents their client records, and every request can carry names, account numbers, medical details, screenshots and PDFs to a cloud model. agent-egress is a gateway that runs on the office's own computer, between the agents and the AI provider. Personal data is swapped for placeholders before anything leaves the building, and the real details are put back into the answer before the agent sees it, so the work still gets done.</p>
+        <ul class="ticks">
+          <li><b>Reversible, not just blanked out.</b> Each value becomes a stable placeholder like [NAME_1] that stays the same across turns, tool calls, images and documents; replies, including streamed ones, are restored on the way back.</li>
+          <li><b>Sees the whole agent loop.</b> Prompts, tool-call arguments, tool results and streamed responses, in OpenAI-, Anthropic- and Ollama-style APIs.</li>
+          <li><b>Text, tables, screenshots and PDFs.</b> Table headers tell it what the cells below contain; in images the placeholder is painted over the value, so a vision model can still refer to it.</li>
+          <li><b>Fully local.</b> OCR and entity recognition run on the office's own hardware. No second cloud service ever sees the data, including ours.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="flow" aria-label="Example with made-up data">
+          <div class="step"><div class="who">The agent sends</div><div class="msg">Draft a follow-up for <span class="pii">Jane Sample</span>, MRN <span class="pii">000-12-3456</span>, phone <span class="pii">(313) 555-0142</span>.</div></div>
+          <div class="arrow">↓ agent-egress, on your own PC</div>
+          <div class="step"><div class="who">The cloud model sees</div><div class="msg">Draft a follow-up for <span class="tok">[NAME_1]</span>, MRN <span class="tok">[MRN_1]</span>, phone <span class="tok">[PHONE_1]</span>.</div></div>
+          <div class="arrow">↓ the reply comes back</div>
+          <div class="step"><div class="who">The agent gets</div><div class="msg">Hi <span class="pii">Jane Sample</span>, this is a reminder about your follow-up. Please call us back at <span class="pii">(313) 555-0142</span>.</div></div>
+        </div>
+        <p class="note">Example with made-up data.</p>
+        <table class="spec">
+          <tr><td>For</td><td>Medical and dental practices, law firms, tax and accounting offices, insurance agencies, property managers</td></tr>
+          <tr><td>Runs on</td><td>The office's own computer or a small appliance</td></tr>
+          <tr><td>Works with</td><td>OpenAI-, Anthropic- and Ollama-style APIs, including streaming and tool calls</td></tr>
+          <tr><td>Status</td><td>Working prototype; looking for pilot offices (non-production data)</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="grid g3" style="margin-top:28px">
+        <div class="card stat"><div class="n">0 / 104</div><div class="l">sensitive values readable at the cloud model, end to end</div></div>
+        <div class="card stat"><div class="n">99.8%</div><div class="l">detection precision; recall 94.8-96.5% across seven text formats</div></div>
+        <div class="card stat"><div class="n">6.7 ms</div><div class="l">median inspection time per record</div></div>
+      </div>
+      <p class="note">Measured on synthetic data and scored on held-out test sets never used for tuning. All 104 values were restored to the agent, and after image and PDF redaction 1 of 184 values was still readable on a re-OCR leak test. Not solved yet: identifiers with no label (medical record number recall is 69%), scanned PDFs and handwriting, and keeping PDF layout. These are the focus of the next research phase. Want to pilot it in your office? <a href="#contact">Get in touch</a>.</p>
+    </div>
+  </section>
+
+  <section id="building">
+    <div class="wrap split">
+      <div>
+        <div class="kicker">Also in development</div>
         <h2>npc-minds: generative agents that remember, plan and talk to each other</h2>
         <p class="sub">An engine that gives every character in a simulated world its own mind, after Stanford's <em>Generative Agents</em> research (Park et al., 2023). Each agent keeps a memory stream, reflects on what it has lived through, plans its day, and passes news to the agents it meets - so information spreads through a population the way it does through a town.</p>
         <ul class="ticks">
@@ -499,7 +550,7 @@ h2 .badge{-webkit-text-fill-color:var(--accent2)}
           <label><span>Organization <span class="opt">(optional)</span></span><input name="org" autocomplete="organization" maxlength="160"></label>
           <label>Topic
             <select name="topic">
-              <option>Private AI setup</option><option>Network privacy audit</option><option>AI automation &amp; bots</option><option>Product showcase &amp; pitch deck</option>
+              <option>AI privacy gateway (agent-egress)</option><option>Private AI setup</option><option>Network privacy audit</option><option>AI automation &amp; bots</option><option>Product showcase &amp; pitch deck</option>
               <option>Wireless power / licensing</option><option>Edge security / SENTINEL</option><option>Government contracting</option><option>Something else</option>
             </select>
           </label>
