@@ -3,28 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Games — EnergenAI · Clock Out, Yakoon! and Shell Out!</title>
-<meta name="description" content="Cozy games from EnergenAI: Clock Out, Yakoon!, a free night-shift life-sim for Windows (English + Korean beta), and Shell Out!, a two-phone island board game, coming soon.">
-<meta property="og:title" content="Clock Out, Yakoon! — a cozy life-sim for night owls">
-<meta property="og:description" content="Look after Yakoon, a raccoon girl on the night shift in a sleepy town of night animals. Free on itch.io.">
+<title>Our games: Clock Out, Yakoon!, Lampwick Drop and Lampwick Nights | EnergenAI</title>
+<meta name="description" content="Cozy games from EnergenAI: Clock Out, Yakoon! (a free night-shift life sim for Windows), Lampwick Drop and Lampwick Drop Deluxe, Lampwick Nights on Roblox, and Shell Out!, coming soon.">
+<link rel="canonical" href="https://energenai.org/games.html">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="EnergenAI">
+<meta property="og:title" content="Our games: Clock Out, Yakoon!, Lampwick Drop and Lampwick Nights | EnergenAI">
+<meta property="og:description" content="Look after Yakoon, a raccoon girl on the night shift in a sleepy town of night animals. Free on itch.io, plus Lampwick Drop and Lampwick Nights on Roblox.">
 <meta property="og:url" content="https://energenai.org/games.html">
-<meta property="og:image" content="https://energenai.org/media/game-flat.webp">
+<meta property="og:image" content="https://energenai.org/media/games-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Our Games: cozy nights in Lampwick">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://energenai.org/media/games-og.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/bagel-fat-one.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/jua.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="family/fonts/bagel-fat-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="family/fonts/jua.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="family/family.css">
 <link rel="stylesheet" href="site.css">
 <meta name="theme-color" content="#141a33">
 </head>
 <body>
-<header>
-  <nav class="wrap">
+<header class="top">
+  <nav class="wrap" aria-label="Main">
     <a class="brand" href="./" aria-label="EnergenAI home">
-      <svg viewBox="0 0 32 32" fill="none" width="28" height="28"><rect x="1" y="1" width="30" height="30" rx="8" stroke="#ffc477" stroke-width="2"/><path d="M8 20c3-6 13-6 16 0M11 16c2-3.5 8-3.5 10 0" stroke="#ffc477" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="22" r="2.4" fill="#2fb7a8"/></svg>
+      <svg viewBox="0 0 32 32" fill="none" width="28" height="28" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" stroke="#ffc477" stroke-width="2"/><path d="M8 20c3-6 13-6 16 0M11 16c2-3.5 8-3.5 10 0" stroke="#ffc477" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="22" r="2.4" fill="#2fb7a8"/></svg>
       EnergenAI
     </a>
     <div class="links">
-      <a class="hot" href="#yakoon">Clock Out, Yakoon!</a>
+      <a href="#yakoon">Clock Out, Yakoon!</a>
+      <a href="#more-games">More games</a>
       <a href="#shell-out">Shell Out!</a>
       <a href="#devlog">Devlog</a>
       <a href="./">Company site</a>
@@ -33,40 +42,64 @@
   </nav>
 </header>
 <main id="top">
-  <section class="hero" id="yakoon">
-    <img class="lantern" src="media/ui/lantern.png" width="277" height="277" alt="">
-    <div class="wrap">
+  <section class="f-hero">
+    <img class="lantern" src="family/ui/lantern.png" width="277" height="277" alt="">
+    <div class="f-wrap f-hero-grid">
       <div>
-        <span class="tag">Games by EnergenAI</span>
-        <h1 class="sr-only">Clock Out, Yakoon!</h1>
-        <img class="game-logo" src="media/game-logo.webp" width="900" height="441" alt="Clock Out, Yakoon! (칼퇴해, 야쿤!)" fetchpriority="high">
-        <p class="lede">A cozy life-sim for night owls. Lampwick only wakes up when the sun goes down. Yakoon, a raccoon girl with a soft spot for shiny things, has just started the night shift at Nocturne Parcel, and you look after her: all night, every night.</p>
-        <div class="cta">
-          <a class="btn" href="https://energenai.itch.io/clock-out-yakoon">Download free on itch.io</a>
-          <a class="btn ghost" href="https://www.youtube.com/@NightshiftRacoon/live"><img src="media/ui/icon_play.png" width="104" height="74" alt="">Watch it play itself, live</a>
-        </div>
-        <div class="chips"><span class="chip o">Free, or name your own price</span><span class="chip">Windows 10/11, 64-bit</span><span class="chip t">English + 한국어 (beta)</span><span class="chip">Mouse + keyboard or controller</span></div>
+        <h1 class="f-title" style="--t:url(/media/games-title.webp)"><img src="/media/games-title.webp" width="1200" height="403" alt="Our Games: cozy nights in Lampwick" fetchpriority="high"></h1>
+        <p class="f-line">Small cozy games, all set in a sleepy town that wakes up at night.</p>
+        <dl class="f-facts">
+          <div><dt>What</dt><dd>Four games, one more coming</dd></div>
+          <div><dt>Price</dt><dd>Three free, one $2.99</dd></div>
+          <div><dt>Where</dt><dd>Windows (itch.io) and Roblox</dd></div>
+          <div><dt>Made by</dt><dd>Dirt, with AI help</dd></div>
+        </dl>
+        <div class="f-cta"><a class="f-btn" href="https://energenai.itch.io/clock-out-yakoon">Download Yakoon free</a></div>
       </div>
-      <figure class="stamp tilt-r"><img src="media/game-flat.webp" width="1280" height="720" alt="In-game screenshot: Yakoon in her furnished flat at night, with the needs panel, the clock card and the town map around the room"><figcaption>In-game screenshot</figcaption></figure>
+      <figure class="stamp tilt-r hero-pic"><img src="media/game-flat-640.webp" srcset="media/game-flat-640.webp 640w, media/game-flat.webp 1280w" sizes="(max-width:900px) 92vw, 500px" width="1280" height="720" alt="In-game screenshot: Yakoon in her furnished flat at night, with the needs panel, the clock card and the town map around the room"><figcaption>In-game screenshot</figcaption></figure>
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <div class="kicker">What you do</div>
-      <h2>Every dawn: clock out, or one more hour?</h2>
-      <p class="sub">Overtime pays, but it costs her. A bad night is just a bad night: no real-money store, nothing locked behind a timer. Play it like a game, or leave it running like a desk pet.</p>
-      <div class="feats">
-        <div class="card"><div class="icon"><img src="media/ui/icon_moon.png" alt="" width="52" height="48"></div><h3>Her nights, your way</h3><p>Keep her fed, rested, clean, entertained and social, and watch her stress: it all changes how well she works. Queue up her night (cook noodles, shower, play on the laptop, doodle at the easel) or switch on free will and let her live her own life.</p></div>
-        <div class="card"><div class="icon"><img src="media/ui/icon_parcel.png" alt="" width="52" height="48"></div><h3>The job</h3><p>Sort Rush, the parcel-sorting game of the shift: play it by hand or let her auto-sort. 40 desk moments where coworkers ask for favours and things go wrong. Keep Mr. Hootsworth's "!" meter down, or get called into the boss's office, and work your way up to Desk Clerk.</p></div>
-        <div class="card"><div class="icon"><img src="media/ui/icon_pad.png" alt="" width="52" height="48"></div><h3>A town that lives at night</h3><p>Six places: her flat, the street, the office, the rooftop, the Night Owl Cafe and the Nightjar Mini-Mart. Friends: Pip the bat, Dusty the moth, Miso at the noodle cart, Fen next door, Clove at the cafe and Noni at the mart. 25 events, from a meteor shower to a lantern festival, and the first snow of winter.</p></div>
-        <div class="card"><div class="icon"><img src="media/ui/icon_moon.png" alt="" width="52" height="48"></div><h3>Make it hers</h3><p>30 pieces of furniture to arrange, from a kotatsu for snowy nights to a telescope for the moon. 24 shinies to find around town. Moon stamps, earned only by playing (never bought), for hats, scarves, hoodie colours and room themes.</p></div>
+  <section id="yakoon">
+    <div class="wrap split">
+      <div>
+        <h2><img class="game-logo" src="media/game-logo.webp" width="900" height="441" loading="lazy" alt="Clock Out, Yakoon! (칼퇴해, 야쿤!)"></h2>
+        <p class="sub">A cozy life-sim for night owls. Lampwick only wakes up when the sun goes down. Yakoon, a raccoon girl with a soft spot for shiny things, has just started the night shift at Nocturne Parcel, and you look after her: all night, every night.</p>
+        <div class="chips"><span class="chip o">Free, or name your own price</span><span class="chip">Windows 10/11, 64-bit</span><span class="chip t">English + 한국어 (beta)</span><span class="chip">Mouse + keyboard or controller</span></div>
+        <div class="cta">
+          <a class="btn" href="https://energenai.itch.io/clock-out-yakoon">Download free on itch.io</a>
+          <a class="btn ghost" href="https://www.youtube.com/@NightshiftRacoon/live"><img src="family/ui/icon_play.png" width="104" height="74" alt="">Watch it play itself, live</a>
+        </div>
       </div>
-      <div class="shots">
-        <figure class="stamp tilt-l"><img src="media/game-street-640.webp" srcset="media/game-street-640.webp 640w, media/game-street.webp 1280w" sizes="(max-width:700px) 92vw, 370px" width="640" height="360" loading="lazy" alt="In-game screenshot: a Lampwick street at night outside the Lampwick Flats and the Night Owl Cafe"></figure>
+      <figure class="stamp tilt-r"><img src="media/game-street-640.webp" srcset="media/game-street-640.webp 640w, media/game-street.webp 1280w" sizes="(max-width:900px) 92vw, 540px" width="1280" height="720" loading="lazy" alt="In-game screenshot: a Lampwick street at night outside the Lampwick Flats and the Night Owl Cafe"><figcaption>In-game screenshot</figcaption></figure>
+    </div>
+    <div class="wrap">
+      
+      <h3 class="mini">Every dawn: clock out, or one more hour?</h3>
+      <p class="sub">Overtime pays, but it costs her. A bad night is just a bad night: no real-money store, nothing locked behind a timer. Play it like a game, or leave it running like a desk pet.</p>
+      <details class="more"><summary>What you do in it</summary><div class="feats">
+        <div class="card"><div class="icon"><img src="family/ui/icon_moon.png" alt="" width="52" height="48"></div><h3>Her nights, your way</h3><p>Keep her fed, rested, clean, entertained and social, and watch her stress: it all changes how well she works. Queue up her night (cook noodles, shower, play on the laptop, doodle at the easel) or switch on free will and let her live her own life.</p></div>
+        <div class="card"><div class="icon"><img src="family/ui/icon_parcel.png" alt="" width="52" height="48"></div><h3>The job</h3><p>Sort Rush, the parcel-sorting game of the shift: play it by hand or let her auto-sort. 40 desk moments where coworkers ask for favours and things go wrong. Keep Mr. Hootsworth's "!" meter down, or get called into the boss's office, and work your way up to Desk Clerk.</p></div>
+        <div class="card"><div class="icon"><img src="family/ui/icon_pad.png" alt="" width="52" height="48"></div><h3>A town that lives at night</h3><p>Six places: her flat, the street, the office, the rooftop, the Night Owl Cafe and the Nightjar Mini-Mart. Friends: Pip the bat, Dusty the moth, Miso at the noodle cart, Fen next door, Clove at the cafe and Noni at the mart. 25 events, from a meteor shower to a lantern festival, and the first snow of winter.</p></div>
+        <div class="card"><div class="icon"><img src="family/ui/icon_moon.png" alt="" width="52" height="48"></div><h3>Make it hers</h3><p>30 pieces of furniture to arrange, from a kotatsu for snowy nights to a telescope for the moon. 24 shinies to find around town. Moon stamps, earned only by playing (never bought), for hats, scarves, hoodie colours and room themes.</p></div>
+      </div>
+      </details><div class="shots two">
         <figure class="stamp tilt-r"><img src="media/game-latte-640.webp" srcset="media/game-latte-640.webp 640w, media/game-latte.webp 1280w" sizes="(max-width:700px) 92vw, 370px" width="640" height="360" loading="lazy" alt="In-game screenshot: the Latte Art mini-game, tracing a heart in the foam while Clove from the cafe watches"></figure>
         <figure class="stamp tilt-l"><img src="media/game-lantern-640.webp" srcset="media/game-lantern-640.webp 640w, media/game-lantern.webp 1280w" sizes="(max-width:700px) 92vw, 370px" width="640" height="360" loading="lazy" alt="In-game screenshot: the Lantern Night mini-game on Yakoon's laptop, a pixel-art night sky over rooftops"></figure>
       </div>
+    </div>
+  </section>
+
+  <section id="more-games">
+    <div class="wrap">
+      <div class="kicker">More games</div>
+      <h2>More from Lampwick</h2>
+      <div class="covers">
+        <article class="card game"><img src="media/lampwick-drop.jpg" width="630" height="500" loading="lazy" alt="Cover art of Lampwick Drop"><div><h3>Lampwick Drop</h3><p class="where">Windows · free, or name your own price</p><p>A small 2D puzzle game: light up a sleepy town, one bouncing Shiny at a time.</p><p><a href="https://energenai.itch.io/lampwick-drop">Get it on itch.io</a></p></div></article>
+        <article class="card game"><img src="media/lampwick-drop-deluxe.jpg" width="630" height="500" loading="lazy" alt="Cover art of Lampwick Drop Deluxe"><div><h3>Lampwick Drop Deluxe</h3><p class="where">Windows · $2.99</p><p>The bigger version: a whole town to light up, across 40 streets with real lantern light.</p><p><a href="https://energenai.itch.io/lampwick-drop-deluxe">See it on itch.io</a></p></div></article>
+        <article class="card game"><img src="media/lampwick-nights-roblox.jpg" width="630" height="500" loading="lazy" alt="Screenshot of Lampwick Nights on Roblox: Yakoon on a snowy night street outside the parcel office"><div><h3>Lampwick Nights</h3><p class="where">Roblox · free to play</p><p>Clock in at Nocturne Parcel, race the timer in Night Shift Sort Rush and find the Shinies along the street.</p><p><a href="https://www.roblox.com/games/111315658798230/Lampwick-Nights-Clock-Out-Yakoon">Play on Roblox</a></p></div></article>
+      </div>
+      <p class="note">Prices as shown on the stores on December 21, 2026. The stores have the current ones.</p>
     </div>
   </section>
 
@@ -76,7 +109,7 @@
         <div class="kicker">Live on YouTube</div>
         <h2>Watch it play itself</h2>
         <p class="sub">With free will on, Yakoon lives her nights on her own. We run the game that way as a live stream: drop in, see what she is up to, and follow along as Lampwick grows.</p>
-        <div class="cta"><a class="btn teal" href="https://www.youtube.com/@NightshiftRacoon/live"><img src="media/ui/icon_play.png" width="104" height="74" alt="">Open the live stream</a></div>
+        <div class="cta"><a class="btn teal" href="https://www.youtube.com/@NightshiftRacoon/live"><img src="family/ui/icon_play.png" width="104" height="74" alt="">Open the live stream</a></div>
       </div>
       <div class="card kraft" id="devlog">
         <h3>Devlog</h3>
@@ -94,26 +127,36 @@
     <div class="wrap">
       <div class="kicker">Next up</div>
       <div class="card kraft soon">
-        <img class="shell" src="media/ui/icon_shell.png" width="100" height="72" alt="">
+        <img class="shell" src="family/ui/icon_shell.png" width="100" height="72" alt="">
         <div><h3>Shell Out!</h3><p>A cozy island board game for phones. Two players, two phones, no game server in between: the phones talk to each other directly. No download yet; it will show up here when it is ready.</p></div>
-        <img class="rubber" src="media/ui/stamp_soon.png" width="278" height="122" alt="Coming soon">
+        <img class="rubber" src="family/ui/stamp_soon.png" width="278" height="122" alt="Coming soon">
       </div>
       <p class="disclose">Made by <b>Dirt</b> at EnergenAI, a small studio. We make our games with the help of generative AI (code, art, music and text) and say so plainly. Follow along on <a href="https://www.youtube.com/@NightshiftRacoon">YouTube</a> and <a href="https://x.com/_____Dirt______">X</a>.</p>
     </div>
   </section>
 </main>
-<footer>
-  <div class="wrap">
-    <span>© <span id="yr">2026</span> EnergenAI LLC · Michigan, USA</span>
-    <a href="./">energenai.org</a>
-    <span class="credit">Site art drawn by AI in Inklapse, our in-house drawing app, in the "Night Post" look of Clock Out, Yakoon!. Fonts: Bagel Fat One and Jua (SIL Open Font License).</span>
-  </div>
+
+<footer class="f-foot">
+<div class="f-wrap">
+<p class="f-fam-h">EnergenAI family</p>
+<ul class="f-fam">
+<li><a href="https://energenai.org/"><b>energenai.org</b><span>The company: private AI, energy research</span></a></li>
+<li><a href="https://tiamat.live/"><b>tiamat.live</b><span>Archive of TIAMAT, an autonomous AI</span></a></li>
+<li><a href="https://the-service.live/"><b>the-service.live</b><span>The shop, run by an AI agent</span></a></li>
+<li><a href="https://the-service.live/games/"><b>Games</b><span>Clock Out, Yakoon! and more</span></a></li>
+<li><a href="https://the-service.live/made-with-comfyui/"><b>Made with ComfyUI</b><span>How the art and music are made</span></a></li>
+</ul>
+<p>© <span id="yr">2026</span> EnergenAI LLC · Michigan, USA · <a href="./">energenai.org</a></p>
+<p>Site art drawn by AI in Inklapse, our in-house drawing app, in the "Night Post" look of Clock Out, Yakoon!. Fonts: Bagel Fat One and Jua (SIL Open Font License).</p>
+<p>Contact: <button type="button" class="mailhold" data-u="troppus" data-d="gro.ianegrene"><span class="mh-fill"></span><span class="mh-label">Press &amp; hold to show the email</span></button><noscript> (turn on JavaScript to see the address)</noscript></p>
+</div>
 </footer>
+<script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+<script src="family/contact.js" defer></script>
 <script>
-document.getElementById("yr").textContent = new Date().getFullYear();
 (function(){
   var d=document.documentElement; d.classList.add("js");
-  var els=[].slice.call(document.querySelectorAll("main section:not(.hero) .wrap > *, main section:not(.hero) .card"));
+  var els=[].slice.call(document.querySelectorAll("main section:not(.f-hero) .wrap > *, main section:not(.f-hero) .card"));
   els.forEach(function(e){e.classList.add("reveal")});
   if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return;}
   var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}})},{rootMargin:"0px 0px -8% 0px"});
